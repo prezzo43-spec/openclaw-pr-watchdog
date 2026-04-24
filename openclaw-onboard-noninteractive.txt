@@ -1,0 +1,30 @@
+Windows detected - OpenClaw runs great on WSL2!
+Native Windows might be trickier.
+Quick setup: wsl --install (one command, one reboot)
+Guide: https://docs.openclaw.ai/windows
+Updated ~\.openclaw\openclaw.json
+Workspace OK: ~\.openclaw\workspace
+Sessions OK: ~\.openclaw\agents\main\sessions
+
+Installed Windows login item: C:\Users\TIMAX GFX\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\OpenClaw Gateway.cmd
+Task script: C:\Users\TIMAX GFX\.openclaw\gateway.cmd
+{
+  "ok": true,
+  "mode": "local",
+  "workspace": "C:\\Users\\TIMAX GFX\\.openclaw\\workspace",
+  "authChoice": "skip",
+  "gateway": {
+    "port": 18789,
+    "bind": "loopback",
+    "authMode": "token",
+    "tailscaleMode": "off"
+  },
+  "installDaemon": true,
+  "daemonInstall": {
+    "requested": true,
+    "installed": true
+  },
+  "daemonRuntime": "node",
+  "skipSkills": true,
+  "skipHealth": true
+}

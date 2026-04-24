@@ -1,0 +1,26 @@
+{
+  "name": "openclaw-pr-watchdog",
+  "version": "1.0.0",
+  "description": "OpenClaw skill — monitor GitHub PRs and alert on Telegram",
+  "type": "module",
+  "main": "skill/runner.js",
+  "scripts": {
+    "start": "node skill/runner.js",
+    "test": "node skill/runner.js --dry-run"
+  },
+  "dependencies": {
+    "@octokit/rest": "^21.0.0",
+    "dotenv": "^17.4.2"
+  },
+  "engines": {
+    "node": ">=22.16"
+  },
+  "keywords": [
+    "openclaw",
+    "github",
+    "pull-requests",
+    "automation",
+    "telegram"
+  ],
+  "license": "MIT"
+}
